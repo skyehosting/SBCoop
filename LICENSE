@@ -1,0 +1,24 @@
+SBCoop - a co-op player replication mod for Stellar Blade (PC)
+Copyright (c) 2026 the SBCoop contributors
+
+This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+International License (CC BY-NC-SA 4.0).
+
+The full legal text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+A plain-language summary: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+In short (the legal text above is what applies):
+  - You may copy, share, change and build on this work, in any medium.
+  - Attribution: credit the SBCoop project, link to the license, and say what you changed.
+  - NonCommercial: you may not use it, or anything made from it, for commercial purposes:
+    no selling, no paywalls, no paid access, no monetizing.
+  - ShareAlike: if you share something made from it, you must share it under this same license,
+    so it stays open for everyone.
+  - No warranty: it is provided as is.
+
+Third-party code in this repository keeps its own license:
+  - tools/lua54/: Lua 5.4 (MIT License, Copyright (c) 1994-2022 Lua.org, PUC-Rio), used only to run
+    the tests; see tools/lua54/LICENSE.
+
+Not affiliated with or endorsed by SHIFT UP, Sony Interactive Entertainment or the UE4SS project.
+No game files are included or distributed.

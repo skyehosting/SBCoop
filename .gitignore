@@ -1,0 +1,15 @@
+# Build output: the DLL is built with tools/build_native.py; releases carry the packaged zip
+native/build/
+dist/
+__pycache__/
+*.pyc
+.env
+.env.*
+# Written by the mod at run time (a player's own settings, codes and diagnostics)
+mod/SBCoop/settings.txt
+mod/SBCoop/settings.txt.bak
+mod/SBCoop/settings.txt.tmp
+mod/SBCoop/codes.txt
+mod/SBCoop/coop_dump.txt
+mod/SBCoop/*.txt.tmp
+relay/sbcoop_relay.ini.local
